@@ -33,4 +33,4 @@ On Windows, compare the printed hash with the one in `SHA256SUMS`.
 ## Good to know
 - Google Chrome is downloaded from Google on first boot of an installed system.
 - KDE usage statistics are ON at the detailed level by default. Turn them off in System Settings.
-- The installer is experimental. Try it in a VM first.
+- The installer has only been tested in a BIOS-mode VM. UEFI, dual boot and real hardware are untested, so back up your data first.
